@@ -649597,7 +649597,7 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Name lang="sv">Förklaring om tillbörlig aktsamhet, ingiven för import/export i enlighet med artikel 3 i förordning (EU) 2023/1115 om avskogning och skogsförstörelse</Name>
       <Name lang="en">Due diligence statement, presented for imports/exports in accordance with Article 3 of (Regulation (EU) 2023/1115 on deforestation and forest degradation)</Name>
       <StartDate>2024-12-31</StartDate>
-      <EndDate>2099-12-31</EndDate>
+      <EndDate>2026-12-29</EndDate>
       <Filter>
         <Name>Filter_EXP-D</Name>
         <Value>1</Value>
@@ -649613,6 +649613,38 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Filter>
         <Name>Filter_IMP-SI</Name>
         <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>C716</Code>
+      <Name lang="fi">Metsäkatoa ja metsien tilan heikkenemistä koskevan asetuksen (EU) 2023/1115 3 artiklan mukainen viennin/tuonnin yhteydessä esitettävä asianmukaista huolellisuutta koskeva vakuutus</Name>
+      <Name lang="sv">Förklaring om tillbörlig aktsamhet, ingiven för import/export i enlighet med artikel 3 i förordning (EU) 2023/1115 om avskogning och skogsförstörelse</Name>
+      <Name lang="en">Due diligence statement, presented for imports/exports in accordance with Article 3 of (Regulation (EU) 2023/1115 on deforestation and forest degradation)</Name>
+      <StartDate>2026-12-30</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
       </Filter>
       <Filter>
         <Name>Filter_TRA</Name>
@@ -649693,7 +649725,7 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Name lang="sv">Deklarationsidentifieringsnummer för den förenklade engångsdeklaration som mikro- eller småskaliga primära verksamhetsutövare lämnat in för import/export, eller som medlemsstaterna gjort tillgängligt för dem i informationssystemet, i enlighet med artikel 4a i förordning (EU) 2023/1115</Name>
       <Name lang="en">Reference number of due diligence statement previously submitted, in accordance with Article 4.8 of Regulation (EU) 2023/1115</Name>
       <StartDate>2026-11-26</StartDate>
-      <EndDate>2099-12-31</EndDate>
+      <EndDate>2026-12-29</EndDate>
       <Filter>
         <Name>Filter_EXP-D</Name>
         <Value>1</Value>
@@ -649713,6 +649745,102 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Filter>
         <Name>Filter_TRA</Name>
         <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>C717</Code>
+      <Name lang="fi">ilmoitustunniste yksinkertaistetulle ilmoitukselle, jonka alkutuotannon mikro- tai pientoimijat ovat toimittaneet tuontia/vientiä varten tai jonka jäsenvaltiot ovat asettaneet saataville tietojärjestelmässä niiden puolesta asetuksen (EU) 2023/1115 4 a artiklan mukaisesti</Name>
+      <Name lang="sv">Deklarationsidentifieringsnummer för den förenklade engångsdeklaration som mikro- eller småskaliga primära verksamhetsutövare lämnat in för import/export, eller som medlemsstaterna gjort tillgängligt för dem i informationssystemet, i enlighet med artikel 4a i förordning (EU) 2023/1115</Name>
+      <Name lang="en">Reference number of due diligence statement previously submitted, in accordance with Article 4.8 of Regulation (EU) 2023/1115</Name>
+      <StartDate>2026-12-30</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>C718</Code>
+      <Name lang="fi">poikkeus asetuksen (EU) 2023/1115 säännöksistä 1 artiklan 2 kohdan nojalla tapauksessa, jossa on kyse sellaisen tuotteen viennistä tai jälleentuonnista, joka on saatettu EU:n markkinoille siirtymäkauden aikana 30. kesäkuuta 2023 alkaen ja soveltamispäivään saakka</Name>
+      <Name lang="sv">Undantag från bestämmelserna i förordning (EU) 2023/1115 vid export eller återimport av en produkt som släppts ut på EU-marknaden under övergångsperioden från den 30 juni 2023 till dess att förordningen börjar tillämpas, i enlighet med artikel 1.2</Name>
+      <Name lang="en">Exemption from the provisions of Regulation (EU) 2023/1115 in case of export or re-import of a product which was placed on the EU market during the transitional period from 30.6.2023 until the entry into application, pursuant to Article 1(2)</Name>
+      <StartDate>2026-12-30</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>C725</Code>
+      <Name lang="fi">muodollisen asianmukaista huolellisuutta koskevan vakuutuksen tai asianmukaista huolellisuutta koskevan vakuutuksen viitenumero taikka asianomaiseen tuotteeseen liittyvä ilmoitustunniste, jota tarkoitetaan asetuksen (EU) 2023/1115 5 artiklan 3 kohdan a alakohdassa ja jonka toimitusketjussa ylempänä sijaitseva toimija on antanut toimitusketjussa alempana sijaitsevalle toimijalle, joka on mikroyritys tai pk-yritys ja ei ole rekisteröitynyt tietojärjestelmään</Name>
+      <Name lang="sv">Referensnumret för den konventionella förklaring om tillbörlig aktsamhet, den förklaring om tillbörlig aktsamhet eller det deklarationsidentifieringsnummer som rör den relevanta produkten, i enlighet med artikel 5.3 a i förordning (EU) 2023/1115, som en verksamhetsutövare i tidigare led tillhandahåller en verksamhetsutövare i senare led som är ett mikroföretag eller en liten eller medelstor verksamhetsutövare och som inte är registrerad i informationssystemet</Name>
+      <Name lang="en">Reference number of conventional due diligence statement, due diligence statement or declaration identifier associated with the relevant product, as referred to in Article 5(3)(a) of Regulation (EU) 2023/1115, provided by the upstream operator to a micro, small and medium-sized downstream operator, not registered in the Information System</Name>
+      <StartDate>2026-12-30</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
       </Filter>
       <Filter>
         <Name>NationalCode</Name>
@@ -650593,6 +650721,38 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Filter>
         <Name>Filter_EXP-D</Name>
         <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>E024</Code>
+      <Name lang="fi">Kiintiötodistus, jonka on myöntänyt Kiinan kansantasavallan Kiinan koneiden ja elektroniikkatuotteiden tuonti- ja vientikauppakamari (CCCME)</Name>
+      <Name lang="sv">Exportkvotintyg utfärdat av Kinas handelskammare för import och export av maskiner och elektroniska produkter (CCCME) i Folkrepubliken Kina</Name>
+      <Name lang="en">Export quota certificate issued by the China Chamber of Commerce for Import and Export of Machinery and Electronic Products (CCCME) of the People’s Republic of China</Name>
+      <StartDate>2026-12-01</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>0</Value>
       </Filter>
       <Filter>
         <Name>Filter_EXP-SI</Name>
@@ -657573,6 +657733,38 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Filter>
         <Name>Filter_EXP-SI</Name>
         <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP-SI</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>NationalCode</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>U191</Code>
+      <Name lang="fi">Komission täytäntöönpanoasetuksen (EU) 2015/2447 92 artiklan mukainen alkuperävakuutus</Name>
+      <Name lang="sv">Ursprungsförsäkran i enlighet med artikel 92 i kommissionens genomförandeförordning (EU) 2015/2447</Name>
+      <Name lang="en">Statement of origin in accordance with Article 92 of Implementing Regulation (EU) 2015/2447</Name>
+      <StartDate>2027-01-01</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_EXP-D</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP-SI</Name>
+        <Value>0</Value>
       </Filter>
       <Filter>
         <Name>Filter_IMP-D</Name>
@@ -731987,6 +732179,34 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       <Name lang="sv">Land för smältning och gjutning av det importerade stålet: Sydkorea</Name>
       <Name lang="en">Country of ‘melt and pour’ of the imported steel: South Korea</Name>
       <StartDate>2026-10-01</StartDate>
+      <EndDate>2026-11-30</EndDate>
+      <Filter>
+        <Name>Filter_CWAR</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>RequiredDescription</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>Y383</Code>
+      <Name lang="fi">Tuontiteräksen ”sulatus- ja valamismaa”: Korean tasavalta</Name>
+      <Name lang="sv">Land för smältning och gjutning av det importerade stålet: Sydkorea</Name>
+      <Name lang="en">Country of ‘melt and pour’ of the imported steel: South Korea</Name>
+      <StartDate>2026-12-01</StartDate>
       <EndDate>2099-12-31</EndDate>
       <Filter>
         <Name>Filter_CWAR</Name>
@@ -732850,11 +733070,123 @@ Agreement between the Parties to the North Atlantic Treaty regarding the Status 
       </Filter>
     </CodeItem>
     <CodeItem>
+      <Code>Y423</Code>
+      <Name lang="fi">asetuksen (EU) 2023/956 soveltamisalaan kuuluvat kolmansista maista peräisin olevat tavaraa, joka on aiemmin luovutettu vapaaseen liikkeeseen Norjan tai Islannin tullialueella</Name>
+      <Name lang="sv">Varor som omfattas av förordning (EU) 2023/956, med ursprung i tredjeländer, som tidigare har övergått till fri omsättning inom Norges eller Islands tullområde</Name>
+      <Name lang="en">Goods subject to Regulation (EU) 2023/956 originating in third countries, previously released for free circulation within the customs territory of Norway or Iceland</Name>
+      <StartDate>2027-01-01</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_CWAR</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>RequiredDescription</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
       <Code>Y424</Code>
       <Name lang="fi">kansainvälisen järjestön virallisessa toiminnassaan maahan tuomat tai sen lukuun toimivan tahon toimesta maahan tuodut tavarat, jotka ovat vapaita tulleista ja veroista sekä tuontikielloista ja -rajoituksista kansainvälisten sopimusten tai päätoimipaikkaa koskevien sopimusten nojalla.</Name>
       <Name lang="sv">Varor som importeras av en internationell organisation eller på dess vägnar för dess officiella verksamhet och som omfattas av befrielse från avgifter och skatter och från gällande förbud mot eller restriktioner för import enligt internationella avtal eller avtal om huvudkontor.</Name>
       <Name lang="en">Goods imported by or on behalf of an international organisation for its official activities, benefiting from exemptions from duties and taxes and from applicable prohibitions and restrictions on imports under international or headquarters agreements</Name>
       <StartDate>2026-10-10</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_CWAR</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>RequiredDescription</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>Y425</Code>
+      <Name lang="fi">Norja –Mannerjalusta tai talousvyöhyke (Hiilidioksidipäästöjen säätömekanismi rajalle)</Name>
+      <Name lang="sv">Norge – kontinentalsockel eller exklusiv ekonomisk zon (Mekanism för Koldioxidjustering vid Gränsen)</Name>
+      <Name lang="en">Norway - Continental shelf or Exclusive Economic Zone (Carbon Border Adjustment Mechanism)</Name>
+      <StartDate>2027-01-01</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_CWAR</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>RequiredDescription</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>Y426</Code>
+      <Name lang="fi">Islanti –Mannerjalusta tai talousvyöhyke (Hiilidioksidipäästöjen säätömekanismi rajalle)</Name>
+      <Name lang="sv">Island – kontinentalsockel eller exklusiv ekonomisk zon (Mekanism för Koldioxidjustering vid Gränsen)</Name>
+      <Name lang="en">Iceland - Continental shelf or Exclusive Economic Zone (Carbon Border Adjustment Mechanism)</Name>
+      <StartDate>2027-01-01</StartDate>
+      <EndDate>2099-12-31</EndDate>
+      <Filter>
+        <Name>Filter_CWAR</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_EXP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_IMP</Name>
+        <Value>1</Value>
+      </Filter>
+      <Filter>
+        <Name>Filter_TRA</Name>
+        <Value>0</Value>
+      </Filter>
+      <Filter>
+        <Name>RequiredDescription</Name>
+        <Value>0</Value>
+      </Filter>
+    </CodeItem>
+    <CodeItem>
+      <Code>Y427</Code>
+      <Name lang="fi">asetuksen (EU) 2023/956 liitteessä I luetellut tavarat, jotka on asetettu unionin tullialueella sisäisen jalostuksen menettelyyn ja jälleenviedään Norjan tai Islannin tullialueelle</Name>
+      <Name lang="sv">Varor som förtecknas i bilaga I till förordning (EU) 2023/956, som har hänförts till förfarandet för aktiv förädling inom unionens tullområde och återexporteras till Norges eller Islands tullområde</Name>
+      <Name lang="en">Goods listed in Annex I to Regulation (EU) 2023/956 which have been placed under the inward processing procedure in the customs territory of the Union and are re-exported to the customs territory of Norway or Iceland</Name>
+      <StartDate>2027-01-01</StartDate>
       <EndDate>2099-12-31</EndDate>
       <Filter>
         <Name>Filter_CWAR</Name>
@@ -798906,5 +799238,5 @@ Check the customs office in the authorisation for centralised clearance for impo
       <Definition lang="en">Mandatory description</Definition>
     </Filter>
   </Definitions>
-  <Generated>2026-12-07T13:36:13.980</Generated>
+  <Generated>2026-12-07T14:44:22.312</Generated>
 </CodeLists>

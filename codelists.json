@@ -771942,12 +771942,30 @@
                         "en": "Due diligence statement, presented for imports/exports in accordance with Article 3 of (Regulation (EU) 2023/1115 on deforestation and forest degradation)"
                     },
                     "StartDate": "2024-12-31",
-                    "EndDate": "2099-12-31",
+                    "EndDate": "2026-12-29",
                     "Filters": {
                         "Filter_EXP-D": 1,
                         "Filter_EXP-SI": 1,
                         "Filter_IMP-D": 0,
                         "Filter_IMP-SI": 0,
+                        "Filter_TRA": 1,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "C716",
+                    "Name": {
+                        "fi": "Metsäkatoa ja metsien tilan heikkenemistä koskevan asetuksen (EU) 2023/1115 3 artiklan mukainen viennin/tuonnin yhteydessä esitettävä asianmukaista huolellisuutta koskeva vakuutus",
+                        "sv": "Förklaring om tillbörlig aktsamhet, ingiven för import/export i enlighet med artikel 3 i förordning (EU) 2023/1115 om avskogning och skogsförstörelse",
+                        "en": "Due diligence statement, presented for imports/exports in accordance with Article 3 of (Regulation (EU) 2023/1115 on deforestation and forest degradation)"
+                    },
+                    "StartDate": "2026-12-30",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 1,
+                        "Filter_EXP-SI": 1,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
                         "Filter_TRA": 1,
                         "NationalCode": 0
                     }
@@ -771996,13 +772014,67 @@
                         "en": "Reference number of due diligence statement previously submitted, in accordance with Article 4.8 of Regulation (EU) 2023/1115"
                     },
                     "StartDate": "2026-11-26",
-                    "EndDate": "2099-12-31",
+                    "EndDate": "2026-12-29",
                     "Filters": {
                         "Filter_EXP-D": 1,
                         "Filter_EXP-SI": 1,
                         "Filter_IMP-D": 0,
                         "Filter_IMP-SI": 0,
                         "Filter_TRA": 1,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "C717",
+                    "Name": {
+                        "fi": "ilmoitustunniste yksinkertaistetulle ilmoitukselle, jonka alkutuotannon mikro- tai pientoimijat ovat toimittaneet tuontia/vientiä varten tai jonka jäsenvaltiot ovat asettaneet saataville tietojärjestelmässä niiden puolesta asetuksen (EU) 2023/1115 4 a artiklan mukaisesti",
+                        "sv": "Deklarationsidentifieringsnummer för den förenklade engångsdeklaration som mikro- eller småskaliga primära verksamhetsutövare lämnat in för import/export, eller som medlemsstaterna gjort tillgängligt för dem i informationssystemet, i enlighet med artikel 4a i förordning (EU) 2023/1115",
+                        "en": "Reference number of due diligence statement previously submitted, in accordance with Article 4.8 of Regulation (EU) 2023/1115"
+                    },
+                    "StartDate": "2026-12-30",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 1,
+                        "Filter_EXP-SI": 1,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
+                        "Filter_TRA": 1,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "C718",
+                    "Name": {
+                        "fi": "poikkeus asetuksen (EU) 2023/1115 säännöksistä 1 artiklan 2 kohdan nojalla tapauksessa, jossa on kyse sellaisen tuotteen viennistä tai jälleentuonnista, joka on saatettu EU:n markkinoille siirtymäkauden aikana 30. kesäkuuta 2023 alkaen ja soveltamispäivään saakka",
+                        "sv": "Undantag från bestämmelserna i förordning (EU) 2023/1115 vid export eller återimport av en produkt som släppts ut på EU-marknaden under övergångsperioden från den 30 juni 2023 till dess att förordningen börjar tillämpas, i enlighet med artikel 1.2",
+                        "en": "Exemption from the provisions of Regulation (EU) 2023/1115 in case of export or re-import of a product which was placed on the EU market during the transitional period from 30.6.2023 until the entry into application, pursuant to Article 1(2)"
+                    },
+                    "StartDate": "2026-12-30",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 0,
+                        "Filter_EXP-SI": 0,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
+                        "Filter_TRA": 0,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "C725",
+                    "Name": {
+                        "fi": "muodollisen asianmukaista huolellisuutta koskevan vakuutuksen tai asianmukaista huolellisuutta koskevan vakuutuksen viitenumero taikka asianomaiseen tuotteeseen liittyvä ilmoitustunniste, jota tarkoitetaan asetuksen (EU) 2023/1115 5 artiklan 3 kohdan a alakohdassa ja jonka toimitusketjussa ylempänä sijaitseva toimija on antanut toimitusketjussa alempana sijaitsevalle toimijalle, joka on mikroyritys tai pk-yritys ja ei ole rekisteröitynyt tietojärjestelmään",
+                        "sv": "Referensnumret för den konventionella förklaring om tillbörlig aktsamhet, den förklaring om tillbörlig aktsamhet eller det deklarationsidentifieringsnummer som rör den relevanta produkten, i enlighet med artikel 5.3 a i förordning (EU) 2023/1115, som en verksamhetsutövare i tidigare led tillhandahåller en verksamhetsutövare i senare led som är ett mikroföretag eller en liten eller medelstor verksamhetsutövare och som inte är registrerad i informationssystemet",
+                        "en": "Reference number of conventional due diligence statement, due diligence statement or declaration identifier associated with the relevant product, as referred to in Article 5(3)(a) of Regulation (EU) 2023/1115, provided by the upstream operator to a micro, small and medium-sized downstream operator, not registered in the Information System"
+                    },
+                    "StartDate": "2026-12-30",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 0,
+                        "Filter_EXP-SI": 0,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
+                        "Filter_TRA": 0,
                         "NationalCode": 0
                     }
                 },
@@ -772503,6 +772575,24 @@
                     "EndDate": "2099-12-31",
                     "Filters": {
                         "Filter_EXP-D": 1,
+                        "Filter_EXP-SI": 1,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
+                        "Filter_TRA": 0,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "E024",
+                    "Name": {
+                        "fi": "Kiintiötodistus, jonka on myöntänyt Kiinan kansantasavallan Kiinan koneiden ja elektroniikkatuotteiden tuonti- ja vientikauppakamari (CCCME)",
+                        "sv": "Exportkvotintyg utfärdat av Kinas handelskammare för import och export av maskiner och elektroniska produkter (CCCME) i Folkrepubliken Kina",
+                        "en": "Export quota certificate issued by the China Chamber of Commerce for Import and Export of Machinery and Electronic Products (CCCME) of the People’s Republic of China"
+                    },
+                    "StartDate": "2026-12-01",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 0,
                         "Filter_EXP-SI": 1,
                         "Filter_IMP-D": 0,
                         "Filter_IMP-SI": 1,
@@ -776428,6 +776518,24 @@
                     "Filters": {
                         "Filter_EXP-D": 0,
                         "Filter_EXP-SI": 1,
+                        "Filter_IMP-D": 0,
+                        "Filter_IMP-SI": 1,
+                        "Filter_TRA": 0,
+                        "NationalCode": 0
+                    }
+                },
+                {
+                    "Code": "U191",
+                    "Name": {
+                        "fi": "Komission täytäntöönpanoasetuksen (EU) 2015/2447 92 artiklan mukainen alkuperävakuutus",
+                        "sv": "Ursprungsförsäkran i enlighet med artikel 92 i kommissionens genomförandeförordning (EU) 2015/2447",
+                        "en": "Statement of origin in accordance with Article 92 of Implementing Regulation (EU) 2015/2447"
+                    },
+                    "StartDate": "2027-01-01",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_EXP-D": 0,
+                        "Filter_EXP-SI": 0,
                         "Filter_IMP-D": 0,
                         "Filter_IMP-SI": 1,
                         "Filter_TRA": 0,
@@ -819299,6 +819407,23 @@
                         "en": "Country of ‘melt and pour’ of the imported steel: South Korea"
                     },
                     "StartDate": "2026-10-01",
+                    "EndDate": "2026-11-30",
+                    "Filters": {
+                        "Filter_CWAR": 1,
+                        "Filter_EXP": 1,
+                        "Filter_IMP": 1,
+                        "Filter_TRA": 0,
+                        "RequiredDescription": 0
+                    }
+                },
+                {
+                    "Code": "Y383",
+                    "Name": {
+                        "fi": "Tuontiteräksen ”sulatus- ja valamismaa”: Korean tasavalta",
+                        "sv": "Land för smältning och gjutning av det importerade stålet: Sydkorea",
+                        "en": "Country of ‘melt and pour’ of the imported steel: South Korea"
+                    },
+                    "StartDate": "2026-12-01",
                     "EndDate": "2099-12-31",
                     "Filters": {
                         "Filter_CWAR": 1,
@@ -819819,6 +819944,23 @@
                     }
                 },
                 {
+                    "Code": "Y423",
+                    "Name": {
+                        "fi": "asetuksen (EU) 2023/956 soveltamisalaan kuuluvat kolmansista maista peräisin olevat tavaraa, joka on aiemmin luovutettu vapaaseen liikkeeseen Norjan tai Islannin tullialueella",
+                        "sv": "Varor som omfattas av förordning (EU) 2023/956, med ursprung i tredjeländer, som tidigare har övergått till fri omsättning inom Norges eller Islands tullområde",
+                        "en": "Goods subject to Regulation (EU) 2023/956 originating in third countries, previously released for free circulation within the customs territory of Norway or Iceland"
+                    },
+                    "StartDate": "2027-01-01",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_CWAR": 1,
+                        "Filter_EXP": 1,
+                        "Filter_IMP": 1,
+                        "Filter_TRA": 0,
+                        "RequiredDescription": 0
+                    }
+                },
+                {
                     "Code": "Y424",
                     "Name": {
                         "fi": "kansainvälisen järjestön virallisessa toiminnassaan maahan tuomat tai sen lukuun toimivan tahon toimesta maahan tuodut tavarat, jotka ovat vapaita tulleista ja veroista sekä tuontikielloista ja -rajoituksista kansainvälisten sopimusten tai päätoimipaikkaa koskevien sopimusten nojalla.",
@@ -819826,6 +819968,57 @@
                         "en": "Goods imported by or on behalf of an international organisation for its official activities, benefiting from exemptions from duties and taxes and from applicable prohibitions and restrictions on imports under international or headquarters agreements"
                     },
                     "StartDate": "2026-10-10",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_CWAR": 1,
+                        "Filter_EXP": 1,
+                        "Filter_IMP": 1,
+                        "Filter_TRA": 0,
+                        "RequiredDescription": 0
+                    }
+                },
+                {
+                    "Code": "Y425",
+                    "Name": {
+                        "fi": "Norja –Mannerjalusta tai talousvyöhyke (Hiilidioksidipäästöjen säätömekanismi rajalle)",
+                        "sv": "Norge – kontinentalsockel eller exklusiv ekonomisk zon (Mekanism för Koldioxidjustering vid Gränsen)",
+                        "en": "Norway - Continental shelf or Exclusive Economic Zone (Carbon Border Adjustment Mechanism)"
+                    },
+                    "StartDate": "2027-01-01",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_CWAR": 1,
+                        "Filter_EXP": 1,
+                        "Filter_IMP": 1,
+                        "Filter_TRA": 0,
+                        "RequiredDescription": 0
+                    }
+                },
+                {
+                    "Code": "Y426",
+                    "Name": {
+                        "fi": "Islanti –Mannerjalusta tai talousvyöhyke (Hiilidioksidipäästöjen säätömekanismi rajalle)",
+                        "sv": "Island – kontinentalsockel eller exklusiv ekonomisk zon (Mekanism för Koldioxidjustering vid Gränsen)",
+                        "en": "Iceland - Continental shelf or Exclusive Economic Zone (Carbon Border Adjustment Mechanism)"
+                    },
+                    "StartDate": "2027-01-01",
+                    "EndDate": "2099-12-31",
+                    "Filters": {
+                        "Filter_CWAR": 1,
+                        "Filter_EXP": 1,
+                        "Filter_IMP": 1,
+                        "Filter_TRA": 0,
+                        "RequiredDescription": 0
+                    }
+                },
+                {
+                    "Code": "Y427",
+                    "Name": {
+                        "fi": "asetuksen (EU) 2023/956 liitteessä I luetellut tavarat, jotka on asetettu unionin tullialueella sisäisen jalostuksen menettelyyn ja jälleenviedään Norjan tai Islannin tullialueelle",
+                        "sv": "Varor som förtecknas i bilaga I till förordning (EU) 2023/956, som har hänförts till förfarandet för aktiv förädling inom unionens tullområde och återexporteras till Norges eller Islands tullområde",
+                        "en": "Goods listed in Annex I to Regulation (EU) 2023/956 which have been placed under the inward processing procedure in the customs territory of the Union and are re-exported to the customs territory of Norway or Iceland"
+                    },
+                    "StartDate": "2027-01-01",
                     "EndDate": "2099-12-31",
                     "Filters": {
                         "Filter_CWAR": 1,
@@ -877291,5 +877484,5 @@
             }
         }
     ],
-    "Generated": "2026-12-07T13:36:13.980"
+    "Generated": "2026-12-07T14:44:22.312"
 }
