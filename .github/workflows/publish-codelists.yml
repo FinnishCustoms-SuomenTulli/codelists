@@ -1,0 +1,61 @@
+name: Publish code lists
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - codelists.zip
+      - index.html
+      - .github/workflows/publish-codelists.yml
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out publication
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Prepare downloads
+        shell: python
+        run: |
+          from pathlib import Path
+          from shutil import copyfile, copyfileobj
+          from zipfile import ZipFile
+
+          site = Path("_site")
+          site.mkdir()
+          copyfile("index.html", site / "index.html")
+          copyfile("codelists.zip", site / "codelists.zip")
+          with ZipFile("codelists.zip") as archive:
+              for name in ("codelists.xml", "codelists.json"):
+                  with archive.open(name) as source, (site / name).open("wb") as target:
+                      copyfileobj(source, target)
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
